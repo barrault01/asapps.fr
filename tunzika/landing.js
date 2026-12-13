@@ -21,6 +21,7 @@ const translations = {
     navFeatures: "Fonctions",
     navPrivacy: "Confidentialité",
     download: "Obtenir Tunzika",
+    googlePlay: "Télécharger sur Google Play",
     heroEyebrow: "Un peu plus d’âme dans votre quotidien",
     listen: "Écoutez.",
     discover: "Découvrez.",
@@ -101,13 +102,13 @@ const translations = {
     privacyTitleStart: "Le son est là.",
     privacyTitleEnd: "Les données restent ici.",
     privacyText:
-      "Pas de compte Tunzika. Pas de publicité. Pas de serveur d’analyse. Votre vie musicale vous appartient.",
+      "Écoutez la radio sans compte Tunzika et sans publicité.",
     privacy1Title: "Sans inscription.",
     privacy1Text:
       "Choisissez un pays, trouvez une station et écoutez. C’est tout.",
-    privacy2Title: "Sur votre appareil.",
+    privacy2Title: "Votre historique d’écoute.",
     privacy2Text:
-      "Votre pays, vos radios favorites et votre historique sont stockés localement.",
+      "Votre historique complet reste sur votre appareil. Sur les appareils Apple, iCloud peut synchroniser vos favoris et la dernière station écoutée.",
     privacy3Title: "Vous choisissez l’accès.",
     privacy3Text:
       "Les autorisations du micro, de la caméra et de la musique sont demandées quand vous utilisez ces fonctions.",
@@ -116,7 +117,7 @@ const translations = {
     proTitleStart: "La radio est gratuite.",
     proTitleEnd: "Plus de place avec Pro.",
     proText:
-      "Écoutez d’abord. Pour une plus grande collection et davantage de personnalisation, il y a Tunzika Pro.",
+      "Sur iPhone et iPad, Tunzika Pro offre plus de personnalisation, des favoris et des reconnaissances de morceaux en illimité.",
     freeTitle: "Appuyez sur lecture.",
     freeText: "Tout pour trouver votre station.",
     free1: "Radio gratuite dans le pays choisi",
@@ -135,7 +136,7 @@ const translations = {
     downloadStart: "Trouvons",
     downloadEnd: "votre son.",
     downloadText:
-      "Tunzika pour iPhone et iPad. Un peu plus de musique dans votre journée.",
+      "Écoutez la radio sur iPhone, iPad, Mac, Apple Watch, Apple Vision Pro ou Android.",
     downloadNote:
       "La radio nécessite une connexion internet. Les flux sont fournis par des stations indépendantes.",
     faqTitleStart: "Quelques questions",
@@ -143,7 +144,7 @@ const translations = {
     faqSupport: "Consulter l’assistance Tunzika",
     faq1Q: "Tunzika est-elle gratuite ?",
     faq1A:
-      "Oui. La radio est gratuite dans le pays choisi, avec lecture en arrière-plan et minuteur. La version gratuite comprend 5 favorites et 3 reconnaissances de morceaux ou scans d’album au total. Tunzika Pro lève ces limites et donne accès aux changements de pays et à la personnalisation.",
+      "Oui. La radio est gratuite dans le pays choisi, avec lecture en arrière-plan et minuteur. Sur iPhone et iPad, la version gratuite comprend 5 favorites et 3 reconnaissances de morceaux ou scans d’album au total. Tunzika Pro lève ces limites et donne accès aux changements de pays et à la personnalisation.",
     faq2Q: "Faut-il un abonnement Apple Music ?",
     faq2A:
       "Pas pour écouter la radio. La lecture Apple Music et le Blind Test nécessitent une autorisation et un abonnement Apple Music compatible. La disponibilité dépend de votre compte et de votre région.",
@@ -155,10 +156,10 @@ const translations = {
       "La radio en direct nécessite une connexion internet. Tunzika ne télécharge pas les flux radio ni les morceaux Apple Music pour une écoute hors connexion.",
     faq5Q: "Mon historique radio se synchronise-t-il ?",
     faq5A:
-      "Votre pays, vos radios favorites et votre historique restent sur votre appareil. Tunzika n’exploite ni service de compte ni serveur d’analyse. Les fonctions musicales et de reconnaissance utilisent les services Apple. Les stations reçoivent les informations réseau habituelles lors de la connexion.",
+      "L’historique complet reste sur chaque appareil. Si iCloud est disponible, les favoris et la dernière station écoutée se synchronisent entre les appareils associés au même compte Apple. Sur Android, les favoris et l’historique restent sur l’appareil.",
     faq6Q: "Quelles langues sont disponibles dans l’app ?",
     faq6A:
-      "Tunzika est disponible en anglais, français, portugais brésilien, espagnol, allemand et italien sur iPhone et iPad.",
+      "L’App Store indique 44 langues. Sur Android, l’app est disponible en français, anglais, portugais, espagnol, allemand et italien.",
     footerTagline: "Radio. Musique. Jeu.",
     support: "Assistance",
     privacyPolicy: "Confidentialité",
@@ -180,6 +181,7 @@ const translations = {
     navFeatures: "Recursos",
     navPrivacy: "Privacidade",
     download: "Baixar Tunzika",
+    googlePlay: "Baixar no Google Play",
     heroEyebrow: "Mais alma no som do seu dia",
     listen: "Ouça.",
     discover: "Descubra.",
@@ -257,12 +259,12 @@ const translations = {
     privacyTitleStart: "Muito som.",
     privacyTitleEnd: "Discrição nos dados.",
     privacyText:
-      "Sem conta Tunzika. Sem publicidade. Sem servidor de análise. Sua vida musical pertence a você.",
+      "Ouça rádio sem conta Tunzika e sem anúncios.",
     privacy1Title: "Sem cadastro.",
     privacy1Text: "Escolha um país, encontre uma rádio e ouça. Só isso.",
-    privacy2Title: "No seu aparelho.",
+    privacy2Title: "Seu histórico.",
     privacy2Text:
-      "Seu país, suas rádios favoritas e seu histórico ficam armazenados localmente.",
+      "O histórico completo fica no aparelho. Nos dispositivos Apple, o iCloud pode sincronizar suas favoritas e a última rádio ouvida.",
     privacy3Title: "Você escolhe o acesso.",
     privacy3Text:
       "As permissões de microfone, câmera e música são solicitadas quando você usa esses recursos.",
@@ -271,7 +273,7 @@ const translations = {
     proTitleStart: "O rádio é grátis.",
     proTitleEnd: "Mais espaço com Pro.",
     proText:
-      "Ouça primeiro. Se quiser uma coleção maior e mais personalização, existe o Tunzika Pro.",
+      "No iPhone e no iPad, o Tunzika Pro oferece mais opções de personalização, favoritas e reconhecimentos de músicas ilimitados.",
     freeTitle: "É só dar play.",
     freeText: "Tudo para encontrar sua rádio.",
     free1: "Rádio ao vivo grátis no país escolhido",
@@ -289,7 +291,7 @@ const translations = {
     downloadEyebrow: "Sua próxima favorita está por aí",
     downloadStart: "Vamos encontrar",
     downloadEnd: "seu som.",
-    downloadText: "Tunzika para iPhone e iPad. Coloque mais música no seu dia.",
+    downloadText: "Ouça no iPhone, iPad, Mac, Apple Watch, Apple Vision Pro ou Android.",
     downloadNote:
       "Rádio exige conexão com a internet. As transmissões são fornecidas por emissoras independentes.",
     faqTitleStart: "Algumas coisas",
@@ -297,7 +299,7 @@ const translations = {
     faqSupport: "Visitar o suporte Tunzika",
     faq1Q: "Tunzika é grátis?",
     faq1A:
-      "Sim. Rádio ao vivo é grátis no país escolhido, com reprodução em segundo plano e timer. A versão gratuita inclui 5 favoritas e 3 reconhecimentos de músicas ou scans de álbum no total. Tunzika Pro remove esses limites e libera trocas de país e personalização.",
+      "Sim. Rádio ao vivo é grátis no país escolhido, com reprodução em segundo plano e timer. No iPhone e no iPad, a versão gratuita inclui 5 favoritas e 3 reconhecimentos de músicas ou scans de álbum no total. Tunzika Pro remove esses limites e libera trocas de país e personalização.",
     faq2Q: "Preciso de uma assinatura do Apple Music?",
     faq2A:
       "Você não precisa do Apple Music para ouvir rádio. A reprodução do Apple Music e o Blind Test exigem acesso autorizado e uma assinatura compatível. A disponibilidade depende da sua conta e região.",
@@ -309,10 +311,10 @@ const translations = {
       "Rádio ao vivo exige conexão com a internet. Tunzika não baixa transmissões de rádio ou músicas do Apple Music para ouvir offline.",
     faq5Q: "Meu histórico de rádio sincroniza entre aparelhos?",
     faq5A:
-      "Seu país, suas rádios favoritas e seu histórico ficam no seu aparelho. Tunzika não tem serviço de conta ou servidor de análise. Recursos opcionais de reconhecimento e música usam serviços da Apple, e as emissoras recebem informações padrão de rede quando você se conecta.",
+      "O histórico completo fica em cada aparelho. Com o iCloud disponível, as favoritas e a última rádio ouvida são sincronizadas entre dispositivos com a mesma Conta Apple. No Android, as favoritas e o histórico ficam no aparelho.",
     faq6Q: "Quais idiomas o app oferece?",
     faq6A:
-      "Tunzika está disponível em inglês, francês, português brasileiro, espanhol, alemão e italiano para iPhone e iPad.",
+      "A App Store lista 44 idiomas. No Android, o app está disponível em português, inglês, francês, espanhol, alemão e italiano.",
     footerTagline: "Rádio. Música. Jogo.",
     support: "Suporte",
     privacyPolicy: "Privacidade",
@@ -327,7 +329,7 @@ const localeMetadata = {
   en: {
     title: "Tunzika — Listen. Discover. Play.",
     description:
-      "Your favorite radio, your next music discovery, and a playlist quiz. Meet Tunzika for iPhone and iPad. Free radio. No account. Just press play.",
+      "Listen to free live radio on iPhone, iPad, Mac, Apple Watch, Apple Vision Pro, or Android. Save favorite stations and listen in the car with CarPlay.",
     download: "Download Tunzika on the App Store",
     language: "Website language",
     previous: "Show previous app screen",
@@ -338,7 +340,7 @@ const localeMetadata = {
   fr: {
     title: "Tunzika — Écoutez. Découvrez. Jouez.",
     description:
-      "Vos radios favorites, vos découvertes musicales et un quiz de playlists. Tunzika pour iPhone et iPad. Radio gratuite, sans compte.",
+      "Radio gratuite sur iPhone, iPad, Mac, Apple Watch, Apple Vision Pro et Android. Retrouvez vos favoris en voiture avec CarPlay.",
     download: "Télécharger Tunzika sur l’App Store",
     language: "Langue du site",
     previous: "Afficher la capture précédente",
@@ -349,7 +351,7 @@ const localeMetadata = {
   pt: {
     title: "Tunzika — Ouça. Descubra. Jogue.",
     description:
-      "Suas rádios favoritas, descobertas musicais e um quiz de playlists. Tunzika para iPhone e iPad. Rádio grátis, sem conta.",
+      "Rádio ao vivo grátis no iPhone, iPad, Mac, Apple Watch, Apple Vision Pro e Android. Ouça suas favoritas no carro com o CarPlay.",
     download: "Baixar Tunzika na App Store",
     language: "Idioma do site",
     previous: "Mostrar a tela anterior",

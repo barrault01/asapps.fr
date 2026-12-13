@@ -294,10 +294,27 @@ svg {
   color: #53594f;
   text-wrap: balance;
 }
+.store-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.play-button {
+  padding: 12px 18px;
+  border: 1px solid var(--ink);
+  border-radius: 8px;
+  color: var(--ink);
+  font-weight: 700;
+}
+.play-button:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
 .store-link {
   display: block;
   width: 166px;
-  margin-inline: auto;
   transition: transform 0.2s;
 }
 .store-link:hover {
@@ -910,7 +927,7 @@ svg {
   max-width: 540px;
   margin-inline: auto;
 }
-.download-section .store-link {
+.download-section .store-buttons {
   margin-top: 28px;
 }
 .download-section .download-note {

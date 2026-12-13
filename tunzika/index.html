@@ -7,13 +7,13 @@
     <title>Tunzika — Listen. Discover. Play.</title>
     <meta
       name="description"
-      content="Your favorite radio, your next music discovery, and a playlist quiz. Meet Tunzika for iPhone and iPad. Free radio. No account. Just press play."
+      content="Listen to free live radio on iPhone, iPad, Mac, Apple Watch, Apple Vision Pro, or Android. Save favorite stations and listen in the car with CarPlay."
     />
     <link rel="canonical" href="https://asapps.fr/tunzika/" />
     <meta property="og:title" content="Tunzika — Listen. Discover. Play." />
     <meta
       property="og:description"
-      content="Live radio, music discovery, and a playlist quiz. A little more soul in your everyday listening."
+      content="Listen to free live radio on iPhone, iPad, Mac, Apple Watch, Apple Vision Pro, or Android. Save favorite stations and listen in the car with CarPlay."
     />
     <meta property="og:url" content="https://asapps.fr/tunzika/" />
     <meta property="og:type" content="website" />
@@ -34,8 +34,8 @@
       crossorigin
     />
     <link rel="preload" href="assets/home-light.webp" as="image" />
-    <link rel="stylesheet" href="landing.css?v=20261004-1" />
-    <script src="landing.js?v=20261004-1" defer></script>
+    <link rel="stylesheet" href="landing.css?v=20261211-1" />
+    <script src="landing.js?v=20261211-1" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main" data-copy="skip">Skip to content</a>
@@ -57,7 +57,7 @@
         </div>
         <a
           class="nav-download"
-          href="https://apps.apple.com/app/id6811324576"
+          href="#download"
           data-copy="download"
           >Get Tunzika</a
         >
@@ -148,16 +148,19 @@
             Your favorite radio. The song you just fell for. A quiz you can’t
             stop playing. All in one beautifully analog app.
           </p>
-          <a
-            class="store-link"
-            href="https://apps.apple.com/app/id6811324576"
-            aria-label="Download Tunzika on the App Store"
-            ><img
-              src="assets/app-store.svg"
-              alt="Download on the App Store"
-              width="166"
-              height="55"
-          /></a>
+          <div class="store-buttons">
+            <a
+              class="store-link"
+              href="https://apps.apple.com/app/id6811324576"
+              aria-label="Download Tunzika on the App Store"
+              ><img
+                src="assets/app-store.svg"
+                alt="Download on the App Store"
+                width="166"
+                height="55"
+            /></a>
+            <a class="play-button" href="https://play.google.com/store/apps/details?id=fr.asapps.tunzika" data-copy="googlePlay">Get it on Google Play</a>
+          </div>
           <p class="hero-note" data-copy="heroNote">
             Free radio. No account. Just press play.
           </p>
@@ -584,10 +587,7 @@
               >Quiet on the data.</em
             >
           </h2>
-          <p data-copy="privacyText">
-            No Tunzika account. No advertising. No analytics backend. Your
-            listening life belongs to you.
-          </p>
+          <p data-copy="privacyText">Listen without a Tunzika account or advertising.</p>
         </div>
         <div class="privacy-grid">
           <article>
@@ -599,11 +599,8 @@
           </article>
           <article>
             <span class="privacy-index">02</span>
-            <h3 data-copy="privacy2Title">Stays on your device.</h3>
-            <p data-copy="privacy2Text">
-              Your country, radio favorites, and listening history are stored
-              locally.
-            </p>
+            <h3 data-copy="privacy2Title">Your listening history.</h3>
+            <p data-copy="privacy2Text">Your full history stays on your device. On Apple devices, iCloud can sync your favorites and last station.</p>
           </article>
           <article>
             <span class="privacy-index">03</span>
@@ -629,10 +626,7 @@
               >More room with Pro.</em
             >
           </h2>
-          <p data-copy="proText">
-            Listen first. If you want a bigger collection and more ways to make
-            it yours, there’s Tunzika Pro.
-          </p>
+          <p data-copy="proText">On iPhone and iPad, Tunzika Pro adds unlimited favorites, more ways to personalize the app, and unlimited music recognition.</p>
         </div>
         <div class="plan-grid">
           <article class="plan free-plan">
@@ -651,7 +645,7 @@
             </ul>
             <a
               class="plan-link"
-              href="https://apps.apple.com/app/id6811324576"
+              href="#download"
               data-copy="freeCta"
               >Download free</a
             >
@@ -676,6 +670,7 @@
       </section>
       <section
         class="download-section section"
+        id="download"
         aria-labelledby="download-title"
       >
         <img src="app-icon.png" alt="" width="72" height="72" loading="lazy" />
@@ -686,20 +681,21 @@
           <span data-copy="downloadStart">Let’s find</span>
           <em data-copy="downloadEnd">your sound.</em>
         </h2>
-        <p data-copy="downloadText">
-          Tunzika for iPhone and iPad. Put a little more music in your day.
-        </p>
-        <a
-          class="store-link"
-          href="https://apps.apple.com/app/id6811324576"
-          aria-label="Download Tunzika on the App Store"
-          ><img
-            src="assets/app-store.svg"
-            alt="Download on the App Store"
-            width="166"
-            height="55"
-            loading="lazy"
-        /></a>
+        <p data-copy="downloadText">Listen on iPhone, iPad, Mac, Apple Watch, Apple Vision Pro, or Android.</p>
+        <div class="store-buttons">
+          <a
+            class="store-link"
+            href="https://apps.apple.com/app/id6811324576"
+            aria-label="Download Tunzika on the App Store"
+            ><img
+              src="assets/app-store.svg"
+              alt="Download on the App Store"
+              width="166"
+              height="55"
+              loading="lazy"
+          /></a>
+          <a class="play-button" href="https://play.google.com/store/apps/details?id=fr.asapps.tunzika" data-copy="googlePlay">Get it on Google Play</a>
+        </div>
         <p class="download-note" data-copy="downloadNote">
           Radio requires an internet connection. Streams are provided by
           independent stations.
@@ -723,7 +719,7 @@
             <summary data-copy="faq1Q">Is Tunzika free?</summary>
             <p data-copy="faq1A">
               Yes. Live radio is free in your chosen country, with background
-              playback and a sleep timer. The free tier includes 5 favorites and
+              playback and a sleep timer. On iPhone and iPad, the free tier includes 5 favorites and
               3 song recognitions or album scans combined. Tunzika Pro lifts
               those limits and unlocks country changes and personalization.
             </p>
@@ -760,22 +756,13 @@
             <summary data-copy="faq5Q">
               Does my radio history sync across devices?
             </summary>
-            <p data-copy="faq5A">
-              Your selected country, radio favorites, and radio history stay on
-              your device. Tunzika doesn’t run an account or analytics backend.
-              Optional recognition and music features contact Apple services,
-              and stations receive standard network information when you
-              connect.
-            </p>
+            <p data-copy="faq5A">Your full history stays on each device. When iCloud is available, favorites and the last station you played sync across devices using the same Apple Account. On Android, favorites and history stay on the device.</p>
           </details>
           <details>
             <summary data-copy="faq6Q">
               Which languages does the app support?
             </summary>
-            <p data-copy="faq6A">
-              Tunzika is available in English, French, Brazilian Portuguese,
-              Spanish, German, and Italian on iPhone and iPad.
-            </p>
+            <p data-copy="faq6A">The App Store lists 44 languages. Android supports English, French, Portuguese, Spanish, German, and Italian.</p>
           </details>
         </div>
       </section>
