@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
+  <title>TinyDesk support</title>
+  <meta name="description" content="Set up your first connection, troubleshoot sound and video, or get help directly from the developer.">
+  <link rel="canonical" href="https://asapps.fr/tinydesk/support.html">
+  <link rel="alternate" hreflang="en" href="https://asapps.fr/tinydesk/support.html">
+  <link rel="alternate" hreflang="fr" href="https://asapps.fr/tinydesk/fr/support.html">
+  <link rel="alternate" hreflang="x-default" href="https://asapps.fr/tinydesk/support.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="TinyDesk support">
+  <meta property="og:description" content="Set up your first connection, troubleshoot sound and video, or get help directly from the developer.">
+  <meta property="og:url" content="https://asapps.fr/tinydesk/support.html">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://asapps.fr/tinydesk/assets/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <script>try { const theme=localStorage.getItem('theme'); if(theme==='dark'||(!theme&&matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.dataset.theme='dark' } catch {}</script>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="tinydesk.css">
+  <script defer src="../js/main.js"></script>
+  <script defer src="../js/email.js"></script>
+</head>
+<body class="td">
+  <a class="td-skip" href="#main">Skip to content</a>
+  <header class="td-bar">
+    <a class="td-logo" href="./"><img src="assets/icon.png" width="42" height="42" alt="">TinyDesk</a>
+    <nav aria-label="Main navigation"><a href="./">Overview</a><a href="support.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+    <div class="td-tools">
+      <a href="fr/support.html" lang="fr" hreflang="fr">Français</a>
+      <button class="nav__theme-toggle" aria-label="Switch light or dark theme"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path fill="currentColor" d="M12 3a9 9 0 0 1 0 18Z"/></svg></button>
+    </div>
+  </header>
+  <main id="main">
+    <article class="td-doc">
+      <p class="td-kicker">TinyDesk · Help center</p>
+      <h1>TinyDesk support</h1>
+      <p class="td-intro">Set up your first connection, troubleshoot sound and video, or get help directly from the developer.</p>
+      <nav class="td-index" aria-label="On this page"><a href="#setup">Connect your Mac</a><a href="#help">Troubleshooting</a><a href="#audio">Mac audio</a><a href="#tv">TV mode</a><a href="#contact">Contact support</a></nav>
+      <section id="setup"><h2>Connect your Mac</h2><ol><li>Connect your Mac and your iPhone or iPad to the same trusted Wi-Fi network.</li><li>On the Mac, open <strong>System Settings → General → Sharing</strong>. Turn on Screen Sharing, open its info panel and allow your Mac account.</li><li>In TinyDesk, tap <strong>Find nearby Macs</strong> and allow local network access. Select the Mac or enter its address.</li><li>Select <strong>Mac account</strong>, keep Display on Automatic, and sign in with your Mac login. Choose View only if you just want to watch.</li></ol><p><a href="https://support.apple.com/en-us/guide/mac-help/mh11848/mac">Apple’s Screen Sharing guide ↗</a></p></section>
+      <section id="help"><h2>Troubleshooting</h2><details><summary>Why isn’t my Mac listed?</summary><p>Wake your Mac. On the iPhone or iPad, check Settings → Privacy &amp; Security → Local Network → TinyDesk. Try connecting manually with the Mac’s local hostname or IP address. The default port is 5900.</p></details><details><summary>Why is my login rejected?</summary><p>Use the name and password of an account allowed in Screen Sharing. Classic VNC uses a separate VNC password. In Classic VNC and VNC compatibility modes the picture and keystrokes are unencrypted. Prefer Mac account with Automatic or Apple standard.</p></details><details><summary>How do I remove a saved login?</summary><p>Select the same Mac and authentication method, then choose <strong>Forget password</strong>. Removing a favorite leaves its Keychain entry intact.</p></details><details><summary>What if the picture freezes?</summary><p>Move closer to the Wi-Fi access point and reconnect. If the problem persists, try Display → Apple standard. This keeps the picture encrypted over TCP without remote sound.</p></details></section>
+      <section id="audio"><h2>Mac audio</h2><p>Choose Automatic and switch on <strong>Mac audio</strong> before connecting. Audio requires an accelerated session with a virtual display. Open the session controls and check the stream. <strong>HEVC · SRTP</strong> supports sound. <strong>Apple · TCP</strong> carries the picture only.</p><p>Disconnect other high-performance sessions on this Mac, then reconnect. Play a video and check your device’s volume and audio output, including Bluetooth headphones.</p><p><a href="https://support.apple.com/en-us/guide/remote-desktop/apdf8e09f5a9/mac">Apple’s High Performance requirements ↗</a></p></section>
+      <section id="tv"><h2>TV mode</h2><p>With iOS or iPadOS 27 or later, connect a display by cable or choose Screen Mirroring in Control Center. In TinyDesk, tap <strong>Show on TV</strong>. Use the session controls to return the desktop to your device.</p></section>
+      <section id="contact"><h2>Contact support</h2><p>Email <a href="mailto:contact@asapps.fr?subject=TinyDesk" data-email-user="contact" data-email-domain="asapps.fr" data-email-subject="TinyDesk">contact&#64;asapps.fr</a> with the device models, operating system versions, stream mode and the steps that led to the problem. Leave out passwords, network addresses and private screen content.</p></section>
+    </article>
+  </main>
+  <footer class="td-footer">
+    <a href="../">© 2026 Antoine Barrault · AS Apps</a>
+    <nav aria-label="Footer"><a href="./">Overview</a><a href="support.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
+  <title>Assistance TinyDesk</title>
+  <meta name="description" content="Prépare ta première connexion, résous un problème de son ou d’image et contacte directement le développeur.">
+  <link rel="canonical" href="https://asapps.fr/tinydesk/fr/support.html">
+  <link rel="alternate" hreflang="en" href="https://asapps.fr/tinydesk/support.html">
+  <link rel="alternate" hreflang="fr" href="https://asapps.fr/tinydesk/fr/support.html">
+  <link rel="alternate" hreflang="x-default" href="https://asapps.fr/tinydesk/support.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Assistance TinyDesk">
+  <meta property="og:description" content="Prépare ta première connexion, résous un problème de son ou d’image et contacte directement le développeur.">
+  <meta property="og:url" content="https://asapps.fr/tinydesk/fr/support.html">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:image" content="https://asapps.fr/tinydesk/assets/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/icon.png" type="image/png">
+  <script>try { const theme=localStorage.getItem('theme'); if(theme==='dark'||(!theme&&matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.dataset.theme='dark' } catch {}</script>
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../tinydesk.css">
+  <script defer src="../../js/main.js"></script>
+  <script defer src="../../js/email.js"></script>
+</head>
+<body class="td">
+  <a class="td-skip" href="#main">Aller au contenu</a>
+  <header class="td-bar">
+    <a class="td-logo" href="./"><img src="../assets/icon.png" width="42" height="42" alt="">TinyDesk</a>
+    <nav aria-label="Navigation principale"><a href="./">Présentation</a><a href="support.html" aria-current="page">Assistance</a><a href="privacy.html">Confidentialité</a><a href="terms.html">Conditions</a></nav>
+    <div class="td-tools">
+      <a href="../support.html" lang="en" hreflang="en">English</a>
+      <button class="nav__theme-toggle" aria-label="Changer le thème clair ou sombre"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path fill="currentColor" d="M12 3a9 9 0 0 1 0 18Z"/></svg></button>
+    </div>
+  </header>
+  <main id="main">
+    <article class="td-doc">
+      <p class="td-kicker">TinyDesk · Guide pratique</p>
+      <h1>Assistance TinyDesk</h1>
+      <p class="td-intro">Prépare ta première connexion, résous un problème de son ou d’image et contacte directement le développeur.</p>
+      <nav class="td-index" aria-label="Sur cette page"><a href="#setup">Connecter ton Mac</a><a href="#help">Dépannage</a><a href="#audio">Son du Mac</a><a href="#tv">Mode TV</a><a href="#contact">Contacter l’assistance</a></nav>
+      <section id="setup"><h2>Connecter ton Mac</h2><ol><li>Connecte ton Mac et ton iPhone ou iPad au même réseau Wi-Fi de confiance.</li><li>Sur le Mac, ouvre <strong>Réglages Système → Général → Partage</strong>. Active le partage d’écran, ouvre sa fiche d’information et autorise ton compte Mac.</li><li>Dans TinyDesk, touche <strong>Rechercher les Mac</strong> et autorise l’accès au réseau local. Choisis ton Mac ou saisis son adresse.</li><li>Sélectionne <strong>Compte Mac</strong>, garde l’affichage sur Automatique et utilise tes identifiants de session Mac. Choisis Lecture seule pour simplement regarder.</li></ol><p><a href="https://support.apple.com/fr-fr/guide/mac-help/mh11848/mac">Guide Apple du partage d’écran ↗</a></p></section>
+      <section id="help"><h2>Dépannage</h2><details><summary>Mon Mac n’apparaît pas. Que faire ?</summary><p>Réveille ton Mac. Sur l’iPhone ou l’iPad, vérifie Réglages → Confidentialité et sécurité → Réseau local → TinyDesk. Essaie une connexion manuelle avec le nom local ou l’adresse IP du Mac. Le port par défaut est 5900.</p></details><details><summary>Pourquoi la connexion est-elle refusée ?</summary><p>Utilise le nom et le mot de passe d’un compte autorisé dans Partage d’écran. Le mode VNC classique demande un mot de passe VNC distinct. En VNC classique et en Compatibilité VNC, les images et les frappes circulent en clair. Privilégie Compte Mac avec Automatique ou Apple standard.</p></details><details><summary>Comment supprimer un identifiant ?</summary><p>Sélectionne le même Mac et le même mode de connexion, puis choisis <strong>Oublier le mot de passe</strong>. Retirer un favori conserve son entrée dans le trousseau.</p></details><details><summary>Que faire si l’image se fige ?</summary><p>Rapproche-toi du point d’accès Wi-Fi et reconnecte-toi. Si le problème persiste, essaie Affichage → Apple standard. L’image reste chiffrée sur TCP, sans le son du Mac.</p></details></section>
+      <section id="audio"><h2>Son du Mac</h2><p>Choisis Automatique et active <strong>Son du Mac</strong> avant la connexion. Le son nécessite une session accélérée avec un écran virtuel. Dans les réglages de la session, vérifie le flux. <strong>HEVC · SRTP</strong> prend en charge le son. <strong>Apple · TCP</strong> transmet uniquement l’image.</p><p>Ferme les autres sessions haute performance sur ce Mac, puis reconnecte-toi. Lance une vidéo et vérifie le volume et la sortie audio de ton appareil, y compris les écouteurs Bluetooth.</p><p><a href="https://support.apple.com/fr-fr/guide/remote-desktop/apdf8e09f5a9/mac">Conditions du mode Haute performance d’Apple ↗</a></p></section>
+      <section id="tv"><h2>Mode TV</h2><p>Sous iOS ou iPadOS 27 ou ultérieur, branche un écran par câble ou sélectionne Recopie de l’écran dans le centre de contrôle. Dans TinyDesk, touche <strong>Afficher sur la TV</strong>. Les réglages de session permettent de rapatrier le bureau.</p></section>
+      <section id="contact"><h2>Contacter l’assistance</h2><p>Écris à <a href="mailto:contact@asapps.fr?subject=TinyDesk" data-email-user="contact" data-email-domain="asapps.fr" data-email-subject="TinyDesk">contact&#64;asapps.fr</a> en précisant les modèles des appareils, les versions des systèmes, le mode de flux et les étapes du problème. Ne joins aucun mot de passe, adresse réseau ou contenu privé de ton écran.</p></section>
+    </article>
+  </main>
+  <footer class="td-footer">
+    <a href="../../">© 2026 Antoine Barrault · AS Apps</a>
+    <nav aria-label="Pied de page"><a href="./">Présentation</a><a href="support.html" aria-current="page">Assistance</a><a href="privacy.html">Confidentialité</a><a href="terms.html">Conditions</a></nav>
+  </footer>
+</body>
+</html>
