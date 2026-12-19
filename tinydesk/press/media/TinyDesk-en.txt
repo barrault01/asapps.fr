@@ -1,0 +1,31 @@
+Press release  /  Preview  /  December 19, 2026
+
+Meet Tiny, the mascot bringing your Mac desktop to iPhone and iPad with TinyDesk
+
+AS Apps is previewing TinyDesk, an app that lets you view and control a Mac over the same Wi-Fi network. On an unfolded iPhone Duo, the Mac desktop sits on top and the lower half of the screen becomes a trackpad.
+
+You’ve just settled on the couch. Did you fix the title on that first slide? Open TinyDesk on your iPhone. The presentation is right where you left it on your Mac. Zoom in to check the title, then switch to control mode to fix a typo with the keyboard.
+
+A little computer with an orange screen
+
+Tiny greets you with a pixel smile while the app connects to your Mac. In the 1.1.0 beta, hold a standard iPhone or an iPad in portrait and watch Tiny pick up an illustrated miniature desktop and carry it back to the mobile screen. The animation tells the story of the connection.
+
+A trackpad that stays out of the way
+
+On an unfolded iPhone Duo in portrait, you can move the pointer without covering the slide. On iPhone and iPad, you can also tap the desktop directly or stay in view-only mode to check an export without accidentally clicking anything.
+
+Built on macOS Screen Sharing
+
+On a trusted Wi-Fi network, enable Screen Sharing on the Mac, allow local network access on the iPhone or iPad and sign in with a Mac account that has permission to connect. There’s no additional software to install on the Mac. A practice mode lets you try the gestures without a computer.
+
+Availability
+
+AS Apps plans to release TinyDesk as a free download on the App Store for iOS 18 and iPadOS 18 or later. A launch date has yet to be announced.
+
+About AS Apps
+
+Antoine Barrault is the independent developer behind AS Apps. He built TinyDesk to bring familiar Mac controls to a touchscreen.
+
+Press contact  ·  Antoine Barrault, AS Apps
+contact@asapps.fr
+https://asapps.fr/tinydesk/

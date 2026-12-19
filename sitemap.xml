@@ -114,7 +114,7 @@
   <url><loc>https://asapps.fr/kitchentime/terms.html</loc><lastmod>2026-11-29</lastmod></url>
   <url>
     <loc>https://asapps.fr/tinydesk/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://asapps.fr/tinydesk/support.html</loc>
@@ -130,7 +130,7 @@
   </url>
   <url>
     <loc>https://asapps.fr/tinydesk/fr/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://asapps.fr/tinydesk/fr/support.html</loc>
@@ -144,4 +144,7 @@
     <loc>https://asapps.fr/tinydesk/fr/terms.html</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
+  <url><loc>https://asapps.fr/tinydesk/press/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://asapps.fr/tinydesk/press/fr/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://asapps.fr/tinydesk/press/de/</loc><lastmod>2026-12-19</lastmod></url>
 </urlset>

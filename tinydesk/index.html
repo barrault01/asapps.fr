@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'">
   <title>TinyDesk — Mac remote desktop for iPhone and iPad</title>
-  <meta name="description" content="Control your Mac from your iPhone or iPad over Wi-Fi. TinyDesk uses the screen sharing built into macOS, so there’s nothing extra to install on your Mac.">
+  <meta name="description" content="Control your Mac from your iPhone or iPad over Wi‑Fi. TinyDesk uses the screen sharing built into macOS, so there’s nothing extra to install on your Mac.">
   <link rel="canonical" href="https://asapps.fr/tinydesk/">
   <link rel="alternate" hreflang="en" href="https://asapps.fr/tinydesk/">
   <link rel="alternate" hreflang="fr" href="https://asapps.fr/tinydesk/fr/">
   <link rel="alternate" hreflang="x-default" href="https://asapps.fr/tinydesk/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="TinyDesk — Mac remote desktop for iPhone and iPad">
-  <meta property="og:description" content="Control your Mac from your iPhone or iPad over Wi-Fi. TinyDesk uses the screen sharing built into macOS, so there’s nothing extra to install on your Mac.">
+  <meta property="og:description" content="Control your Mac from your iPhone or iPad over Wi‑Fi. TinyDesk uses the screen sharing built into macOS, so there’s nothing extra to install on your Mac.">
   <meta property="og:url" content="https://asapps.fr/tinydesk/">
   <meta property="og:locale" content="en_US">
   <meta property="og:image" content="https://asapps.fr/tinydesk/assets/share.jpg">
@@ -23,46 +23,110 @@
   <link rel="stylesheet" href="tinydesk.css">
   <script defer src="../js/main.js"></script>
   <script defer src="../js/email.js"></script>
+  <link rel="stylesheet" href="home.css">
+  <script defer src="home.js"></script>
 </head>
-<body class="td">
+<body class="td home">
   <a class="td-skip" href="#main">Skip to content</a>
   <header class="td-bar">
-    <a class="td-logo" href="./"><img src="assets/icon.png" width="42" height="42" alt="">TinyDesk</a>
-    <nav aria-label="Main navigation"><a href="./" aria-current="page">Overview</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+    <a class="td-logo" href="index.html"><img src="assets/icon.png" width="42" height="42" alt="">TinyDesk</a>
+    <nav aria-label="Main navigation">
+      <a href="#duo">iPhone Duo</a>
+      <a href="#displays">Displays</a>
+      <a href="support.html">Support</a>
+      <a href="press/index.html">Press</a>
+    </nav>
     <div class="td-tools">
-      <a href="fr/" lang="fr" hreflang="fr">Français</a>
+      <a href="fr/index.html" lang="fr" hreflang="fr">Français</a>
       <button class="nav__theme-toggle" aria-label="Switch light or dark theme"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path fill="currentColor" d="M12 3a9 9 0 0 1 0 18Z"/></svg></button>
     </div>
   </header>
   <main id="main">
-    <section class="td-hero">
-      <div>
-        <p class="td-kicker">iPhone &amp; iPad · Remote desktop</p>
-        <h1>Your Mac,<br><em>within reach.</em></h1>
-        <p class="td-intro">Control your Mac from your iPhone or iPad over Wi-Fi. TinyDesk uses the screen sharing built into macOS, so there’s nothing extra to install on your Mac.</p>
-        <div class="td-actions"><a class="td-button" href="support.html#setup">Connect your Mac <span aria-hidden="true">→</span></a>
-        <a class="td-link" href="#tour">See the app <span aria-hidden="true">↓</span></a></div>
-        <p class="td-requires">Requires iOS 18 or iPadOS 18 or later.</p>
+    <section class="intro">
+      <svg class="intro__wave" aria-hidden="true" viewBox="0 0 1600 670" preserveAspectRatio="none" fill="none" stroke-width="20">
+        <path stroke="#ffbb29" transform="translate(0 0)" d="M-20 572 C 643 572 702 588 1000 384 S 1330 172 1620 156"/>
+        <path stroke="#fc702c" transform="translate(0 19)" d="M-20 572 C 643 572 702 588 1000 384 S 1330 172 1620 156"/>
+        <path stroke="#dc3844" transform="translate(0 38)" d="M-20 572 C 643 572 702 588 1000 384 S 1330 172 1620 156"/>
+        <path stroke="#8d448c" transform="translate(0 57)" d="M-20 572 C 643 572 702 588 1000 384 S 1330 172 1620 156"/>
+        <path stroke="#2c4887" transform="translate(0 76)" d="M-20 572 C 643 572 702 588 1000 384 S 1330 172 1620 156"/>
+        <path stroke="#05988e" transform="translate(0 95)" d="M-20 572 C 643 572 702 588 1000 384 S 1330 172 1620 156"/>
+      </svg>
+      <div class="wrap split">
+        <div class="intro__copy">
+          <p class="eyebrow">Remote desktop · iPhone &amp; iPad</p>
+          <h1>Your Mac,<br><em>in your pocket.</em></h1>
+          <p class="lead">Meet Tiny. Control your Mac from your iPhone or iPad on the same Wi‑Fi network with TinyDesk. No extra app on your Mac.</p>
+          <div class="actions">
+            <a class="td-button" href="press/media/TinyDesk-en.mp4" id="watch"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M3 1L15 8 3 15Z"/></svg>Watch the demo <small>0:20</small></a>
+            <a class="td-link" href="support.html#setup">Connect my Mac <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="intro__note">Preview · iOS 18 or iPadOS 18 and later</p>
+        </div>
+        <div class="intro__art">
+          <span aria-hidden="true">✦</span><span aria-hidden="true">✦</span>
+          <img src="assets/studio.webp" width="960" height="692" alt="Tiny, the smiling retro computer, next to an iPhone" fetchpriority="high">
+        </div>
       </div>
-      <div class="td-studio"><img src="assets/studio.webp" width="960" height="692" alt="A smiling vintage Mac alongside an iPhone" fetchpriority="high"></div>
     </section>
-    <section id="tour" class="td-tour">
-      <h2>From the couch to the keyboard.</h2>
+    <section class="duo" id="duo">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">iPhone Duo · Laptop mode</p>
+          <h2>Mac up top.<br><em>Trackpad below.</em></h2>
+          <p class="lead">Unfold iPhone Duo and check a slide without covering it. Move one finger across the lower half to point, or scroll with two.</p>
+        </div>
+        <img class="duo__device" src="assets/laptop-en.webp" width="1440" height="1278" alt="Duo mockup with The Alps above the trackpad">
+      </div>
+    </section>
+    <section class="screens" id="displays">
+      <div class="wrap">
+        <p class="eyebrow">In beta · TinyDesk 1.1.0</p>
+        <h2>One display <em>or both.</em></h2>
+        <p class="lead">Your slides are on the left. Your export is on the right. Try switching views here.</p>
+        <fieldset class="switcher">
+          <legend>Display selection preview</legend>
+          <input type="radio" name="monitor" value="0" id="monitor0"><label for="monitor0">Display 1</label>
+          <input type="radio" name="monitor" value="1" id="monitor1"><label for="monitor1">Display 2</label>
+          <input type="radio" name="monitor" value="2" id="monitor2" checked><label for="monitor2">Both</label>
+          <div class="switcher__stage">
+            <div class="monitor"><img src="assets/slides-en.webp" width="1120" height="700" loading="lazy" alt="Display 1, The Alps slide deck"></div>
+            <div class="monitor"><img src="assets/export-en.webp" width="1120" height="700" loading="lazy" alt="Display 2, document export at 78%"></div>
+          </div>
+        </fieldset>
+        <p class="fine">Depending on the sharing mode, TinyDesk may need to reconnect to switch displays.</p>
+      </div>
+    </section>
+    <section class="virtual">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">Virtual display · In beta</p>
+          <h2>A desktop<br><em>that fits.</em></h2>
+          <p class="lead">On a compatible Mac, create a virtual display sized to your iPhone or iPad. In laptop mode on iPhone Duo, the desktop fits the upper half.</p>
+        </div>
+        <div class="virtual__art">
+          <img src="assets/portrait-en.webp" width="490" height="1065" alt="Example of a portrait desktop showing export progress" loading="lazy">
+        </div>
+      </div>
+    </section>
+    <div class="wrap">
+      <section id="tour" class="td-tour">
+        <h2>More ways <em>to take control.</em></h2>
       <div class="td-gallery">
         <article class="td-feature">
           <div class="td-shot"><img src="assets/macs-en.webp" width="465" height="1010" alt="Nearby Macs on an iPhone" loading="lazy"></div>
-          <h3>Pick your Mac</h3><p>Find Macs on your Wi-Fi network or enter an address. Star a favorite to find it faster next time.</p>
+          <h3>Pick your Mac</h3><p>Find Macs on your Wi‑Fi network or enter an address. Star a favorite to find it faster next time.</p>
         </article>
         <article class="td-feature">
-          <div class="td-shot"><img src="assets/desk-en.webp" width="711" height="1010" alt="A slide deck and trackpad on an open iPhone Duo" loading="lazy"></div>
-          <h3>Take the trackpad</h3><p>Slide one finger to move the pointer and two to scroll. On an unfolded iPhone Duo, the controls sit below your desktop.</p>
+          <div class="td-shot"><img src="assets/practice-en.webp" width="465" height="1010" alt="Trackpad practice session" loading="lazy"></div>
+          <h3>Try it without a Mac</h3><p>Try moving the pointer and clicking a folder in practice mode before your first connection.</p>
         </article>
         <article class="td-feature">
           <div class="td-shot"><img src="assets/view-en.webp" width="758" height="1010" alt="An iPad showing an export in progress" loading="lazy"></div>
-          <h3>Check in from afar</h3><p>Watch an export finish in View only mode. Pinch to zoom without sending clicks or keystrokes to the Mac.</p>
+          <h3>Check on your Mac</h3><p>Watch an export finish in View only mode. Pinch to zoom without sending clicks or keystrokes to the Mac.</p>
         </article>
       </div>
-    </section>
+
+      </section>
     <section class="td-tv">
       <div><p class="td-kicker">iOS 27 · iPadOS 27</p>
         <h2>Put your Mac on TV.</h2>
@@ -70,10 +134,18 @@
       </div>
       <a class="td-button" href="support.html#tv">Set up TV mode <span aria-hidden="true">→</span></a>
     </section>
+
+    </div>
   </main>
+  <dialog class="film" aria-label="TinyDesk introduction">
+    <button autofocus>Close ×</button>
+    <video controls playsinline preload="none" poster="press/media/cover-en.jpg" src="press/media/TinyDesk-en.mp4" aria-label="TinyDesk" aria-describedby="film-summary"></video>
+    <p id="film-summary">Tiny carries a miniature desktop. A slide appears on iPhone. On the unfolded Duo, the trackpad stays below the slide.</p>
+  </dialog>
   <footer class="td-footer">
+    <a class="td-link" href="press/index.html">Press kit</a>
     <a href="../">© 2026 Antoine Barrault · AS Apps</a>
-    <nav aria-label="Footer"><a href="./" aria-current="page">Overview</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+    <nav aria-label="Footer"><a href="index.html" aria-current="page">Overview</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
   </footer>
 </body>
 </html>

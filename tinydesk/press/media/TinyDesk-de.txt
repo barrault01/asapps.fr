@@ -1,0 +1,31 @@
+Pressemitteilung  /  Vorschau  /  19. Dezember 2026
+
+TinyDesk stellt Tiny vor, das Maskottchen, das den Mac-Schreibtisch auf iPhone und iPad bringt
+
+AS Apps gibt einen ersten Einblick in TinyDesk. Mit der App lässt sich ein Mac im selben WLAN vom iPhone oder iPad aus bedienen. Auf dem aufgeklappten iPhone Duo erscheint der Mac-Schreibtisch oben, die untere Hälfte wird zum Trackpad.
+
+Gerade auf dem Sofa angekommen, kommt der Zweifel. Ist der Titel auf der ersten Folie wirklich korrigiert? Ein Blick in TinyDesk auf dem iPhone genügt. Die Präsentation ist auf dem Mac noch geöffnet. Zum Lesen lässt sich der Titel vergrößern. Im Steuerungsmodus kann man den Tippfehler gleich per Tastatur korrigieren.
+
+Ein kleiner Rechner mit einem Lächeln aus Pixeln
+
+Während TinyDesk die Verbindung zum Mac aufbaut, begrüßt Tiny die Nutzerinnen und Nutzer auf seinem orangefarbenen Bildschirm. In der Betaversion 1.1.0 holt Tiny auf einem klassischen iPhone oder iPad im Hochformat eine gezeichnete Miniatur des Schreibtischs ab und trägt sie zum Mobilgerät.
+
+Freie Sicht auf die Präsentation
+
+Auf dem aufgeklappten iPhone Duo im Hochformat lässt sich der Zeiger bewegen, ohne die Folie zu verdecken. Auf iPhone und iPad kann man den Schreibtisch auch direkt per Fingertipp bedienen oder im Ansichtsmodus den Fortschritt eines Exports prüfen, ohne versehentlich etwas anzuklicken.
+
+Mit der Bildschirmfreigabe von macOS
+
+Beide Geräte müssen sich im selben vertrauenswürdigen WLAN befinden. Auf dem Mac aktiviert man die Bildschirmfreigabe, auf dem Mobilgerät erlaubt man den Zugriff auf das lokale Netzwerk. Die Anmeldung erfolgt über ein berechtigtes Mac-Benutzerkonto. Auf dem Mac ist keine zusätzliche Software nötig. Im Demomodus lassen sich die Gesten auch ohne Mac ausprobieren.
+
+Verfügbarkeit
+
+AS Apps plant, TinyDesk kostenlos im App Store für iOS 18 und iPadOS 18 oder neuer anzubieten. Ein Veröffentlichungstermin steht noch nicht fest.
+
+Über AS Apps
+
+Hinter AS Apps steht der unabhängige Entwickler Antoine Barrault. Mit TinyDesk überträgt er vertraute Bedienelemente des Mac auf den Touchscreen.
+
+Pressekontakt  ·  Antoine Barrault, AS Apps
+contact@asapps.fr
+https://asapps.fr/tinydesk/

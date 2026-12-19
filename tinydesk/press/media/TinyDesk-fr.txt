@@ -1,0 +1,31 @@
+Communiqué de presse  /  Avant-première  /  19 décembre 2026
+
+TinyDesk présente Tiny, la mascotte qui apporte le bureau du Mac sur iPhone et iPad
+
+AS Apps dévoile TinyDesk, une application qui permet de consulter et de piloter son Mac sur le même réseau Wi-Fi. Sur l’iPhone Duo déplié, le bureau occupe la partie haute de l’écran. La partie basse devient un pavé tactile.
+
+Vous venez de quitter votre bureau. Avez-vous bien corrigé le titre de la première diapo ? Depuis le canapé, ouvrez TinyDesk sur votre iPhone. La présentation est toujours ouverte sur le Mac. Zoomez pour relire le titre, puis passez en mode contrôle pour corriger la coquille au clavier.
+
+Un petit ordinateur à l’écran orange
+
+Avec sa coque rétro et son sourire en pixels, Tiny accompagne la connexion au Mac. Dans la version 1.1.0 en test, sur iPhone classique et iPad en portrait, Tiny va chercher une miniature dessinée du bureau et la rapporte sur l’écran mobile. Cette animation illustre le lien entre les deux appareils.
+
+Un pavé tactile sous la présentation
+
+Sur l’iPhone Duo déplié en portrait, les doigts se déplacent sous la diapo sans la masquer. Sur iPhone et iPad, on peut aussi toucher directement le bureau, ou rester en lecture seule pour vérifier l’avancement d’un export sans risquer un clic.
+
+Le partage d’écran intégré au Mac
+
+Sur un réseau Wi-Fi de confiance, activez Partage d’écran dans macOS, autorisez l’accès au réseau local sur l’iPhone ou l’iPad et connectez-vous avec un compte autorisé sur le Mac. Il n’y a rien à installer sur le Mac. Un mode démo permet d’essayer les gestes sans ordinateur.
+
+Disponibilité
+
+AS Apps prépare une sortie gratuite sur l’App Store pour iOS 18 et iPadOS 18 ou versions ultérieures. La date de lancement reste à confirmer.
+
+À propos d’AS Apps
+
+Antoine Barrault, développeur indépendant derrière AS Apps, conçoit TinyDesk pour retrouver sur un écran tactile les gestes familiers du Mac.
+
+Contact presse  ·  Antoine Barrault, AS Apps
+contact@asapps.fr
+https://asapps.fr/tinydesk/fr/
