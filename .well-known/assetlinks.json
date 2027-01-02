@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "fr.asapps.sixnations",
+    "sha256_cert_fingerprints": ["00:4B:C4:A1:D7:2B:15:39:85:59:A0:EF:D2:13:30:47:43:84:0D:AB:C6:A7:80:05:14:29:2A:17:44:28:E3:56"]
+  }
+}]

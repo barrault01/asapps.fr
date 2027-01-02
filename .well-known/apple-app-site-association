@@ -1,0 +1,8 @@
+{
+  "applinks": {
+    "details": [{
+      "appIDs": ["6WG24E98W6.me.barraultantoine.6nations"],
+      "components": [{ "/": "/sixnations/join/", "?": { "code": "?*" } }]
+    }]
+  }
+}
